@@ -1,0 +1,163 @@
+﻿section,metric,weight_ge_1,weight_ge_2,threshold,rank,source_id,target_id,source_label,target_label,weight,source_files,source_files_count,cross_state_weight_share_pct,denominator,node_id,node_label,state_tags,eigenvector_centrality
+Threshold comparison,Node count,64,64,,,,,,,,,,,N = 64,,,,
+Threshold comparison,All edges,205,78,,,,,,,,,,,E = 205 (weight >= 1),,,,
+Threshold comparison,Cross-state edges,61,19,,,,,,,,,,,E = 205 total edges,,,,
+Threshold comparison,Isolated nodes,0,17,,,,,,,,,,,N = 64 nodes,,,,
+Threshold comparison,Cross-state co-occurrence weight,87,45,,,,,,,,,,,Sum of cross-state edge weights at each threshold,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,1,person_9aef51199899,person_e0b7729bc48b,樂毅,田單,4,樂毅列傳_史記.txt; 田單列傳_史記.txt,2,4.597701149425287,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,2,person_d9b0f205816a,person_e0b7729bc48b,騎劫,田單,4,樂毅列傳_史記.txt; 田單列傳_史記.txt,2,4.597701149425287,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,3,person_5af098a5a8cf,person_6f623a071f19,王翦,荊軻,3,燕易王至燕王喜_燕召公世家_史記.txt; 荊軻_刺客列傳_史記.txt,2,3.4482758620689653,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,4,person_8f542e93aa02,person_e49006f9bc23,秦昭王,廉頗,3,廉頗藺相如列傳_史記.txt; 燕易王至燕王喜_燕召公世家_史記.txt; 趙肅侯至趙幽繆王_趙世家_史記.txt,3,3.4482758620689653,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,5,person_303ab0037993,person_9aef51199899,齊湣王,樂毅,3,樂毅列傳_史記.txt; 田單列傳_史記.txt; 齊威王至齊王建_田敬仲完世家_史記.txt,3,3.4482758620689653,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,6,person_7af302439370,person_e49006f9bc23,劇辛,廉頗,2,廉頗藺相如列傳_史記.txt; 燕易王至燕王喜_燕召公世家_史記.txt,2,2.2988505747126435,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,7,person_7af302439370,person_88df7d8d5539,劇辛,李牧,2,廉頗藺相如列傳_史記.txt; 燕易王至燕王喜_燕召公世家_史記.txt,2,2.2988505747126435,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,8,person_80eb7f425776,person_b4d00e1a2f3c,君王后,秦始皇,2,齊威王至齊王建_田敬仲完世家_史記.txt,1,2.2988505747126435,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,9,person_cad0e34bdf4a,person_e0b7729bc48b,燕昭王,田單,2,樂毅列傳_史記.txt; 田單列傳_史記.txt,2,2.2988505747126435,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,Top 10 by edge weight,,,weight >= 1,10,person_646b9fccaaf7,person_d6fc006bb919,燕王噲,齊宣王,2,燕易王至燕王喜_燕召公世家_史記.txt,1,2.2988505747126435,Cross-state weight total at threshold >= 1: 87,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,1,person_9aef51199899,person_e0b7729bc48b,樂毅,田單,4,樂毅列傳_史記.txt; 田單列傳_史記.txt,2,8.88888888888889,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,2,person_d9b0f205816a,person_e0b7729bc48b,騎劫,田單,4,樂毅列傳_史記.txt; 田單列傳_史記.txt,2,8.88888888888889,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,3,person_5af098a5a8cf,person_6f623a071f19,王翦,荊軻,3,燕易王至燕王喜_燕召公世家_史記.txt; 荊軻_刺客列傳_史記.txt,2,6.666666666666667,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,4,person_8f542e93aa02,person_e49006f9bc23,秦昭王,廉頗,3,廉頗藺相如列傳_史記.txt; 燕易王至燕王喜_燕召公世家_史記.txt; 趙肅侯至趙幽繆王_趙世家_史記.txt,3,6.666666666666667,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,5,person_303ab0037993,person_9aef51199899,齊湣王,樂毅,3,樂毅列傳_史記.txt; 田單列傳_史記.txt; 齊威王至齊王建_田敬仲完世家_史記.txt,3,6.666666666666667,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,6,person_7af302439370,person_e49006f9bc23,劇辛,廉頗,2,廉頗藺相如列傳_史記.txt; 燕易王至燕王喜_燕召公世家_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,7,person_7af302439370,person_88df7d8d5539,劇辛,李牧,2,廉頗藺相如列傳_史記.txt; 燕易王至燕王喜_燕召公世家_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,8,person_80eb7f425776,person_b4d00e1a2f3c,君王后,秦始皇,2,齊威王至齊王建_田敬仲完世家_史記.txt,1,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,9,person_cad0e34bdf4a,person_e0b7729bc48b,燕昭王,田單,2,樂毅列傳_史記.txt; 田單列傳_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,10,person_646b9fccaaf7,person_d6fc006bb919,燕王噲,齊宣王,2,燕易王至燕王喜_燕召公世家_史記.txt,1,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,11,person_8f542e93aa02,person_9aef51199899,秦昭王,樂毅,2,樂毅列傳_史記.txt; 燕易王至燕王喜_燕召公世家_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,12,person_8f542e93aa02,person_d94c17b28853,秦昭王,趙惠文王,2,廉頗藺相如列傳_史記.txt; 樂毅列傳_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,13,person_6f623a071f19,person_b4d00e1a2f3c,荊軻,秦始皇,2,荊軻_刺客列傳_史記.txt; 齊威王至齊王建_田敬仲完世家_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,14,person_292b29e0b0b7,person_8f542e93aa02,蘇代,秦昭王,2,齊威王至齊王建_田敬仲完世家_史記.txt,1,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,15,person_5bb32cd7d933,person_7af302439370,趙悼襄王,劇辛,2,廉頗藺相如列傳_史記.txt; 燕易王至燕王喜_燕召公世家_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,16,person_ba18fb0b6bdf,person_cad0e34bdf4a,趙武靈王,燕昭王,2,樂毅列傳_史記.txt; 趙肅侯至趙幽繆王_趙世家_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,17,person_0ca6c5b8a82c,person_6f623a071f19,魯句踐,荊軻,2,荊軻_刺客列傳_史記.txt,1,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,18,person_303ab0037993,person_cad0e34bdf4a,齊湣王,燕昭王,2,樂毅列傳_史記.txt; 燕易王至燕王喜_燕召公世家_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Top cross-state pairs,All qualifying cross-state pairs ranked by edge weight,,,weight >= 2,19,person_52f54573fa17,person_7af302439370,龐煖,劇辛,2,燕易王至燕王喜_燕召公世家_史記.txt; 趙肅侯至趙幽繆王_趙世家_史記.txt,2,4.444444444444445,Cross-state weight total at threshold >= 2: 45,,,,
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_fa0d9ccfe181,公子成,趙,0.011251521808864217
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_3417476ebfde,公子章,趙,0.011251521808864217
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_7af302439370,劇辛,燕,0.12870938502343893
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_80eb7f425776,君王后,齊,0.024501482786441427
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_c81e05763b24,呂不韋,秦; 趙,0.24384650131186478
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_7dde320d03a3,夏姬,秦,0.13242502178816706
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_5e24f77b3083,太子丹,燕; 趙; 秦,0.11374887136191512
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_4fd3605da107,嫪毐,秦,0.0341658412706163
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_848b9c7db8f5,子楚,秦; 趙,0.28907240949207136
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_72e3fb71e71a,孟嘗君,齊,0.018690113592954003
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_12a330db7f4f,將渠,燕,0.05508558631042265
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_4ade34e65d36,平原君,趙,0.05842448925107281
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_e49006f9bc23,廉頗,趙; 魏,0.43857203133530565
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_02b82f88a9af,春申君,楚,0.01572457741258902
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_db93730cb1ab,李兌,趙,0.011251521808864217
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_fdec2a39e181,李斯,秦,0.024889459583067625
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_88df7d8d5539,李牧,趙,0.15255686321887266
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_2b411a210a23,樂乘,趙; 燕,0.28094944732881666
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_9aef51199899,樂毅,燕; 趙,0.2151984352416202
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_a3b517190ed9,樂羊,魏,0.012977220859801178
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_dbc081bfb17e,樊於期,秦; 燕,0.01608426969246977
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_0d38738d1015,樓緩,趙; 秦,0.0006847555431958725
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_c71a880cf563,淳于髡,齊,1.3711080380674988e-99
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_21c5be24e55f,燕惠王,燕,0.03403014366012201
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_cad0e34bdf4a,燕昭王,燕,0.11343346521566484
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_ab32dc1981a4,燕王喜,燕,0.06407550316872154
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_646b9fccaaf7,燕王噲,燕,0.02317353825933657
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_5af098a5a8cf,王翦,秦,0.038788740882804436
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_8e4e83a2d9ef,王賁,秦,0.0035438102567048103
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_01fdc2c315a1,田光,燕,0.011771676105809977
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_e0b7729bc48b,田單,齊,0.07058025010672747
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_eaa133f1defa,田嬰,齊,2.5611055789509822e-99
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_caeac579bed2,田忌,齊,3.5909383453090107e-99
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_b4d00e1a2f3c,秦始皇,秦; 趙,0.20389096880778465
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_85bdbc18ac43,秦孝文王,秦,0.24660067707916053
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_a5b2ec1fadaa,秦惠王,秦,0.003799490727994782
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_8f542e93aa02,秦昭王,秦,0.24474123419231775
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_65117e8c66c5,秦舞陽,燕,0.005678879696050268
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_52931ac6a646,繆賢,趙,0.09295740864325357
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_7229afc20960,荀卿,齊; 楚,0.01572457741258902
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_6f623a071f19,荊軻,衛; 燕; 齊,0.052754331341984165
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_713bb93bf704,華陽夫人,秦,0.24660067707916053
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_46984540aead,蓋聶,趙,0.0024638397583731865
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_1222ad94660d,藺相如,趙,0.23735265102989064
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_292b29e0b0b7,蘇代,燕; 齊,0.02428297312392317
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_dff0d52255f0,蘇秦,燕; 齊,0.003638580538922814
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_6bf6ec2685e2,趙固,趙,0.01111778478093014
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_0deef1b84107,趙奢,趙,0.1753946099974533
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_a269ce716f18,趙孝成王,趙,0.14900394001426828
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_5bb32cd7d933,趙悼襄王,趙,0.11010586165038119
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_d94c17b28853,趙惠文王,趙,0.19688020152724858
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_ad139a69d6fa,趙括,趙,0.09230003755466214
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_ba18fb0b6bdf,趙武靈王,趙,0.06266241432013478
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_9eb7aee3e51a,趙王遷,趙,0.08652447093790565
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_4aecdbc6474c,趙豹,趙,0.05093219038617148
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_ca3ba79261ef,鞠武,燕,0.01613604479420846
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_d9b0f205816a,騎劫,燕,0.057111718016421606
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_a1903872167a,騶忌,齊,4.1374576503768345e-99
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_6b7b7bb8fb42,高漸離,燕,0.022776363890024128
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_0ca6c5b8a82c,魯句踐,趙,0.004927679516746373
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_090eb6cf019a,齊威王,齊,1.3711080380674988e-99
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_d6fc006bb919,齊宣王,齊,0.003638580538922814
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_303ab0037993,齊湣王,齊,0.06466938238075647
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 1,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 205 edges",person_52f54573fa17,龐煖,趙,0.08372963720976628
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_fa0d9ccfe181,公子成,趙,0.002969116068529673
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_3417476ebfde,公子章,趙,0.002969116068529673
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_7af302439370,劇辛,燕,0.0358653194810537
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_80eb7f425776,君王后,齊,0.015367482642744986
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_c81e05763b24,呂不韋,秦; 趙,0.3887898750381047
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_7dde320d03a3,夏姬,秦,0.20961448722276468
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_5e24f77b3083,太子丹,燕; 趙; 秦,0.0279947105996492
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_4fd3605da107,嫪毐,秦,0.061248454824490775
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_848b9c7db8f5,子楚,秦; 趙,0.48626191341481534
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_72e3fb71e71a,孟嘗君,齊,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_12a330db7f4f,將渠,燕,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_4ade34e65d36,平原君,趙,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_e49006f9bc23,廉頗,趙; 魏,0.23658738090717552
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_02b82f88a9af,春申君,楚,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_db93730cb1ab,李兌,趙,0.002969116068529673
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_fdec2a39e181,李斯,秦,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_88df7d8d5539,李牧,趙,0.06563469268776961
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_2b411a210a23,樂乘,趙; 燕,0.12754478625635055
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_9aef51199899,樂毅,燕; 趙,0.10606359252314615
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_a3b517190ed9,樂羊,魏,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_dbc081bfb17e,樊於期,秦; 燕,0.0036704894229569926
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_0d38738d1015,樓緩,趙; 秦,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_c71a880cf563,淳于髡,齊,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_21c5be24e55f,燕惠王,燕,0.014277260882022549
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_cad0e34bdf4a,燕昭王,燕,0.04463968554688439
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_ab32dc1981a4,燕王喜,燕,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_646b9fccaaf7,燕王噲,燕,1.711082247622161e-160
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_5af098a5a8cf,王翦,秦,0.008080667972846855
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_8e4e83a2d9ef,王賁,秦,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_01fdc2c315a1,田光,燕,0.0036704894229569926
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_e0b7729bc48b,田單,齊,0.033242764181607584
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_eaa133f1defa,田嬰,齊,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_caeac579bed2,田忌,齊,4.625950558900351e-219
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_b4d00e1a2f3c,秦始皇,秦; 趙,0.14632340538946143
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_85bdbc18ac43,秦孝文王,秦,0.42215921691659114
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_a5b2ec1fadaa,秦惠王,秦,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_8f542e93aa02,秦昭王,秦,0.2023768393150533
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_65117e8c66c5,秦舞陽,燕,0.0024469929486379957
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_52931ac6a646,繆賢,趙,0.051041377910221196
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_7229afc20960,荀卿,齊; 楚,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_6f623a071f19,荊軻,衛; 燕; 齊,0.02329934899331746
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_713bb93bf704,華陽夫人,秦,0.42215921691659114
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_46984540aead,蓋聶,趙,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_1222ad94660d,藺相如,趙,0.13523257666667043
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_292b29e0b0b7,蘇代,燕; 齊,0.021254443617910172
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_dff0d52255f0,蘇秦,燕; 齊,1.711082247622161e-160
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_6bf6ec2685e2,趙固,趙,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_0deef1b84107,趙奢,趙,0.09009143114533834
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_a269ce716f18,趙孝成王,趙,0.06425719901848435
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_5bb32cd7d933,趙悼襄王,趙,0.03550732129657059
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_d94c17b28853,趙惠文王,趙,0.11417689513906228
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_ad139a69d6fa,趙括,趙,0.037271062096319224
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_ba18fb0b6bdf,趙武靈王,趙,0.02233257722735361
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_9eb7aee3e51a,趙王遷,趙,0.006893223970747094
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_4aecdbc6474c,趙豹,趙,0.024847374730879487
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_ca3ba79261ef,鞠武,燕,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_d9b0f205816a,騎劫,燕,0.02987912963882056
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_a1903872167a,騶忌,齊,4.625950558900351e-219
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_6b7b7bb8fb42,高漸離,燕,0.0036704894229569926
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_0ca6c5b8a82c,魯句踐,趙,0.0024469929486379957
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_090eb6cf019a,齊威王,齊,0.0
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_d6fc006bb919,齊宣王,齊,1.711082247622161e-160
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_303ab0037993,齊湣王,齊,0.021397091074437553
+Node eigenvector centrality,Weighted eigenvector centrality,,,weight >= 2,,,,,,,,,,"Threshold graph: N = 64 nodes, E = 78 edges",person_52f54573fa17,龐煖,趙,0.0037667225949440065

@@ -1,0 +1,11 @@
+﻿connection_type,weight_threshold,edge_count,edge_percent_of_threshold_edges,cross_state_count,cross_state_percent_of_cross_state_edges,same_state_count,same_state_percent_of_same_state_edges,all_edges_denominator,cross_state_denominator,same_state_denominator
+Military,weight >= 1,115,56.09756097560976,30,49.18032786885246,85,59.02777777777778,205,61,144
+Court Crisis,weight >= 1,1,0.4878048780487805,1,1.639344262295082,0,0.0,205,61,144
+Espionage/Rumor,weight >= 1,0,0.0,0,0.0,0,0.0,205,61,144
+General/Diplomatic,weight >= 1,18,8.780487804878048,10,16.39344262295082,8,5.555555555555555,205,61,144
+Mix,weight >= 1,71,34.63414634146341,20,32.78688524590164,51,35.41666666666667,205,61,144
+Military,weight >= 2,47,60.256410256410255,10,52.63157894736842,37,62.71186440677966,78,19,59
+Court Crisis,weight >= 2,1,1.282051282051282,1,5.263157894736842,0,0.0,78,19,59
+Espionage/Rumor,weight >= 2,0,0.0,0,0.0,0,0.0,78,19,59
+General/Diplomatic,weight >= 2,1,1.282051282051282,0,0.0,1,1.694915254237288,78,19,59
+Mix,weight >= 2,29,37.17948717948718,8,42.10526315789473,21,35.59322033898305,78,19,59
